@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Exhibits | Texas A&amp;M University Libraries</title>
+  <meta name="description" content="Online exhibits from Texas A&amp;M University Libraries.">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&amp;family=Oswald:wght@200..700&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/aux-chrome.css">
+  <link rel="stylesheet" href="assets/exhibits.css">
+  <!-- Aggie UX: header dropdowns and mobile menu -->
+  <script src="https://aux.tamu.edu/v2/2.1.1/js/aux.js" defer></script>
+</head>
+<body>
+  <!-- Aggie UX icons used by the header. Inlined because aux.tamu.edu does not
+       allow its sprite to be loaded from other sites. -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0" aria-hidden="true">
+    <symbol viewBox='0 0 64 64' id='aux_arrow-up-right'> <path d="M60.98 0H13.5c-1.67 0-3.02 1.35-3.02 3.02s1.35 3.02 3.02 3.02h40.18L.89 58.84a3.018 3.018 0 0 0 0 4.27 3.018 3.018 0 0 0 4.27 0l52.79-52.79V50.5c0 1.67 1.35 3.02 3.02 3.02s3.02-1.35 3.02-3.02V3.02c0-1.67-1.35-3.02-3.02-3.02Z" style="stroke-width:0"></path> </symbol>
+    <symbol viewBox='0 0 64 64' id='aux_building-columns'> <path d="M58.44 18.46 32.87.33c-.52-.37-1.21-.37-1.73 0L5.56 18.46c-.4.28-.63.74-.63 1.22v8.91c0 .83.67 1.5 1.5 1.5h.89v23.5h-.89c-.83 0-1.5.67-1.5 1.5v7.39c0 .83.67 1.5 1.5 1.5h51.14c.83 0 1.5-.67 1.5-1.5v-7.39c0-.83-.67-1.5-1.5-1.5h-.89v-23.5h.89c.83 0 1.5-.67 1.5-1.5v-8.91c0-.49-.24-.94-.63-1.22Zm-2.37 8.63H7.93V22.7h48.14v4.39ZM33.5 53.59v-23.5h8.59v23.5H33.5Zm-11.59 0v-23.5h8.59v23.5h-8.59ZM32 3.39l22.99 16.3H9.01L32 3.39Zm-21.68 26.7h8.59v23.5h-8.59v-23.5Zm45.75 30.89H7.93v-4.39h48.14v4.39Zm-2.39-7.39h-8.59v-23.5h8.59v23.5ZM32 9.37c-2.31 0-4.19 1.88-4.19 4.19s1.88 4.19 4.19 4.19 4.19-1.88 4.19-4.19S34.31 9.37 32 9.37Zm0 5.37c-.65 0-1.19-.53-1.19-1.19s.53-1.19 1.19-1.19 1.19.53 1.19 1.19-.53 1.19-1.19 1.19Z" style="stroke-width:0"></path> </symbol>
+    <symbol viewBox='0 0 64 64' id='aux_circle-info'> <path d="M31.98-.02c-17.68 0-32 14.32-32 32s14.32 32 32 32 32-14.33 32-32-14.33-32-32-32ZM30.5 20.36c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v.74c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5v-.74Zm5.39 24.78H28.1c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5h2.39V28.21H28.1c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5h3.89c.83 0 1.5.67 1.5 1.5v15.43h2.39c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5Z" style="stroke-width:0"></path> </symbol>
+  </svg>
+
+  <div class="aux-chrome">
+    <div aria-label="Skip Navigation" role="navigation">
+      <a href="#main-content" class="skip">Skip to Main Content</a>
+    </div>
+    <header class="main-header site-header" id="navbar">
+      <nav aria-label="Utility" class="utility-nav">
+        <div class="utility-nav__container">
+          <div class="utility-nav__left">
+            <a href="https://www.tamu.edu" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false"><use href="#aux_arrow-up-right"></use></svg>Texas A&amp;M University</a>
+          </div>
+          <div class="utility-nav__right">
+            <ul class="utility-nav__ctas">
+              <li class="utility-nav__cta"><a href="https://library.tamu.edu/askus.html">Help</a></li>
+              <li class="utility-nav__cta"><a href="https://library.tamu.edu/about/hours.html">Hours</a></li>
+              <li class="utility-nav__cta"><a href="https://library.tamu.edu/mylibrary">My Library</a></li>
+            </ul>
+            <div class="menu-item menu-item--dropdown">
+              <button aria-controls="for-you-dropdown" aria-expanded="false" aria-pressed="false" class="utility-nav__persona dropdown-toggle" data-toggle="dropdown" id="libraries" type="button"><svg aria-hidden="true" focusable="false"><use href="#aux_building-columns"></use></svg>Libraries</button>
+              <div class="for-you dropdown" id="for-you-dropdown">
+                <ul aria-label="Libraries dropdown" class="personas dropdown-items">
+                  <li><a href="https://library.tamu.edu/cushing/index.html">Cushing Memorial Library &amp; Archives</a></li>
+                  <li><a href="https://library.tamu.edu/galveston/index.html">Jack K. Williams Library - Galveston</a></li>
+                  <li><a href="https://library.tamu.edu/medical-sciences/index.html">Medical Sciences Library</a></li>
+                  <li><a href="https://library.tamu.edu/index.html">Sterling C. Evans Library &amp; Annex</a></li>
+                  <li><a href="https://library.tamu.edu/wcl/index.html">West Campus Library</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="menu-item menu-item--dropdown">
+              <button aria-controls="quick-links-dropdown" aria-expanded="false" aria-pressed="false" class="utility-nav__quicklinks dropdown-toggle" data-toggle="dropdown" id="information-for" type="button"><svg aria-hidden="true" focusable="false"><use href="#aux_circle-info"></use></svg>Information For</button>
+              <div class="quick-links dropdown" id="quick-links-dropdown">
+                <ul aria-label="Information For dropdown" class="quicklinks dropdown-items">
+                  <li><a href="https://library.tamu.edu/undergrad-info.html">Undergraduates</a></li>
+                  <li><a href="https://library.tamu.edu/grad-info.html">Graduates</a></li>
+                  <li><a href="https://library.tamu.edu/faculty-info.html">Faculty</a></li>
+                  <li><a href="https://library.tamu.edu/services/accessibility.html">Individuals with Disabilities</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="main-header__wrapper main-header__wrapper-college">
+        <div class="site-header__identity">
+          <div class="site-title">
+            <a href="/">Digital Exhibits</a>
+          </div>
+          <div class="identity">
+            <a aria-label="Texas A&amp;M University Libraries" href="https://library.tamu.edu/index.html">
+            <div class="identity__logo">
+              <img alt="Texas A&amp;M University" src="https://aux.tamu.edu/logos/boxTAM.svg"/>
+            </div>
+            <div class="identity__wordmark">
+              <span class="wordmark__small">Texas A&amp;M University</span><span class="wordmark__large">Libraries</span>
+            </div>
+            </a>
+          </div>
+        </div>
+        <div class="mobile-toggle">
+          <button aria-expanded="false" class="mobile-toggle__menu mobile-nav__menu" data-mobilemenu="menu-mobile">Menu<div class="menu__icon"><span></span>
+        </div>
+        </button>
+      </div>
+      <div class="nav-overlay">
+        <nav aria-label="Main Navigation" class="main-nav main-nav--college" id="mega-menu">
+          <div class="main-nav__mobile__top">
+            <button aria-expanded="true" class="close mobile active" data-mobilemenu="menu-mobile">Close</button>
+          </div>
+          <ul class="main-nav__links">
+            <li class="main-nav__item"><a href="#exhibits">Exhibits</a></li>
+            <li class="main-nav__item"><a href="https://digitalcollections.library.tamu.edu/">Digital Collections</a></li>
+          </ul>
+          <div class="mobile-content">
+            <ul class="utility-nav__ctas">
+              <li class="utility-nav__cta"><a href="https://library.tamu.edu/askus.html">Help</a></li>
+              <li class="utility-nav__cta"><a href="https://library.tamu.edu/about/hours.html">Hours</a></li>
+              <li class="utility-nav__cta"><a href="https://library.tamu.edu/mylibrary">My Library</a></li>
+            </ul>
+            <div class="menu-item menu-item--dropdown">
+              <button aria-controls="for-you-dropdown-mobile" aria-expanded="false" aria-pressed="false" class="utility-nav__persona dropdown-toggle" data-toggle="dropdown" id="libraries-mobile" type="button"><svg aria-hidden="true" focusable="false"><use href="#aux_building-columns"></use></svg>Libraries</button>
+              <div class="for-you dropdown" id="for-you-dropdown-mobile">
+                <ul aria-label="Libraries dropdown" class="personas dropdown-items">
+                  <li><a href="https://library.tamu.edu/cushing/index.html">Cushing Memorial Library &amp; Archives</a></li>
+                  <li><a href="https://library.tamu.edu/galveston/index.html">Jack K. Williams Library - Galveston</a></li>
+                  <li><a href="https://library.tamu.edu/medical-sciences/index.html">Medical Sciences Library</a></li>
+                  <li><a href="https://library.tamu.edu/index.html">Sterling C. Evans Library &amp; Annex</a></li>
+                  <li><a href="https://library.tamu.edu/wcl/index.html">West Campus Library</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="menu-item menu-item--dropdown">
+              <button aria-controls="quick-links-dropdown-mobile" aria-expanded="false" aria-pressed="false" class="utility-nav__quicklinks dropdown-toggle" data-toggle="dropdown" id="information-for-mobile" type="button"><svg aria-hidden="true" focusable="false"><use href="#aux_circle-info"></use></svg>Information For</button>
+              <div class="quick-links dropdown" id="quick-links-dropdown-mobile">
+                <ul aria-label="Information For dropdown" class="quicklinks dropdown-items">
+                  <li><a href="https://library.tamu.edu/undergrad-info.html">Undergraduates</a></li>
+                  <li><a href="https://library.tamu.edu/grad-info.html">Graduates</a></li>
+                  <li><a href="https://library.tamu.edu/faculty-info.html">Faculty</a></li>
+                  <li><a href="https://library.tamu.edu/services/accessibility.html">Individuals with Disabilities</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+</div>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero__layout">
+        <div>
+          <h1 class="hero__headline">Digital Exhibits</h1>
+          <p class="hero__description">Explore online exhibits curated by Texas A&amp;M University Libraries, drawing on collections from Cushing Memorial Library &amp; Archives and beyond.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#exhibits">Browse the exhibits</a>
+            <a class="button button--secondary" href="https://digitalcollections.library.tamu.edu/">Visit Digital Collections</a>
+          </div>
+        </div>
+        <!-- Featured exhibit -->
+        <a class="hero__feature" href="/aggieland_through_time">
+          <img src="https://digitalcollections.library.tamu.edu/iiif/2/af8%2Fimage-att-assemplyhall1889-028-edit-e91d579e-5cb1-4240-85b9-d70092594852.jp2/full/pct:25/0/default.jpg" alt="">
+          <span class="hero__caption">Aggieland Through Time</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="exhibits" id="exhibits" aria-labelledby="exhibits-heading">
+      <h2 class="exhibits__heading" id="exhibits-heading">All Exhibits</h2>
+
+      <!-- Shown by the script below once there are two or more exhibits. -->
+      <div class="filter" hidden>
+        <label for="exhibit-filter">Filter exhibits</label>
+        <input id="exhibit-filter" type="search" placeholder="Title or keyword" autocomplete="off">
+        <span class="filter__count" aria-live="polite"></span>
+      </div>
+
+      <!-- To add an exhibit, copy one <li> and edit its link, image and text. -->
+      <ul class="exhibits__grid">
+        <li>
+          <a class="card" href="/aggieland_through_time">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/af8%2Fimage-att-assemplyhall1889-028-edit-e91d579e-5cb1-4240-85b9-d70092594852.jp2/full/pct:25/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Aggieland Through Time</h3>
+              <p class="card__meta">Interactive Map</p>
+              <p class="card__description">Navigate through time with our dynamic mapping system that visualizes the physical growth and architectural evolution of campus. Explore how academic buildings, residence halls, recreational facilities, and iconic landmarks have shaped the Aggie experience across generations.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/canopy-charting-texas/">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2/1701,160,8810,6607/800,600/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Charting Texas: A History of the State Through Maps</h3>
+              <p class="card__description">This exhibition features maps and books, documenting several centuries of exploration and political competition for one specific area of North America — Texas.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/canopy-austins-map-of-texas/">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/bee%2Fimage-sfa-map-600ppi-9c941ce2-df64-4d19-a7ff-5e927b72dd69.jp2/full/!1200,630/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Stephen F. Austin’s 1830 Map of Texas</h3>
+              <p class="card__description">Explore the first edition of Stephen F. Austin’s 1830 Map of Texas, the first map of Texas printed in the United States.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/canopy-stephen-powys-marks-london-1/">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/f75%2Fimage-londonmaps-3736648-01-f8b85a23-02ba-406c-a6a3-4ebd26407576.jp2/full/!1200,630/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">The Stephen Powys Marks London Collection</h3>
+              <p class="card__description">Views of London ranging from original maps and plans from the 18th to the 20th centuries, to facsimiles from the 16th and 17th centuries.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/canopy-william-fairfax-gray-diary/">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/89c%2Fimage-graydiary-0014-a1282492-a572-4476-84f6-86f92c82650f.jp2/113,586,2009,515/full/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">The William Fairfax Gray Diary</h3>
+              <p class="card__description">An Eyewitness Account of the Birth of the Republic of Texas.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/canopy-live-to-build-a-better-world/">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/efa%2Fimage-scifi2021seussthe-0a8a0096-da69-428c-bc6c-61cc0cae7923.jpg/418,2114,1390,1042/800,/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">Live To Build A Better World</h3>
+              <p class="card__description">Despair, Survival, and Hope in Science Fiction’s Response to Environmental Change.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/150-years-and-counting/">
+            <img src="https://digitalcollections.library.tamu.edu/iiif/2/d14%2Fimage-bryanscene10-912d93ad-64d1-4386-b396-b9aeabcbb223.tif/full/!800,800/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">150 Years and Counting: Celebrating 150 Years of the City of Bryan, Texas</h3>
+              <p class="card__description">On November 29, 1871 the City of Bryan officially incorporated. Shortly after incorporation, a public school system was established, a bridge was built across the Navasota River to support local commerce, and a money-lending office was opened. In 2021, Cushing Memorial Library &amp; Archives celebrates the 150th anniversary of the City of Bryan's incorporation through materials we've collected through the years. This digital exhibit highlights the architecture and growth of the city, from a rural settlement to a flourishing city and seat of Brazos County.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="/canopy-alice-in-wonderland/">
+            <img src="https://api.library.tamu.edu/iiif/2/76be4a02-29b0-37e3-a318-48469fa85f17/full/!1200,630/0/default.jpg" alt="" loading="lazy">
+            <div class="card__body">
+              <h3 class="card__title">The Faces of Alice in Wonderland</h3>
+              <p class="card__description">Images of Alice by artists around the world, beginning with her original illustrator, Sir John Tenniel.</p>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <p class="no-results" hidden>No exhibits match that search.</p>
+    </section>
+  </main>
+
+  <footer class="tamu-footer">
+    <div class="tamu-footer__grid">
+      <a class="tamu-footer__support" href="https://library.tamu.edu/about/giving/index.html">Support the Libraries</a>
+      <div>
+        <div class="tamu-footer__askus">
+          <img src="assets/askus_white.png" alt="Ask Us" width="80" height="76">
+          <h2>AskUs Anything<br>at any time.</h2>
+        </div>
+        <ul class="tamu-footer__links">
+          <li><a href="https://library.tamu.edu/askus.html"><i class="fas fa-arrow-circle-right" aria-hidden="true"></i>Chat with Us</a></li>
+          <li><a href="https://library.tamu.edu/about/phone.html"><i class="fas fa-arrow-circle-right" aria-hidden="true"></i>Call Us</a></li>
+          <li><a href="sms:9792561091"><i class="fas fa-arrow-circle-right" aria-hidden="true"></i>Text Us @ 979-256-1091</a></li>
+          <li><a href="https://library.tamu.edu/contact-us.html"><i class="fas fa-arrow-circle-right" aria-hidden="true"></i>Email Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul class="tamu-footer__links">
+          <li><a href="https://library.tamu.edu/about/index.html">About the Libraries</a></li>
+          <li><a href="https://library.tamu.edu/about/phone.html">Quick Phone &amp; Mailing List</a></li>
+          <li><a href="https://library.tamu.edu/directory/">Directory</a></li>
+          <li><a href="https://library.tamu.edu/about/employment.html">Employment</a></li>
+          <li><a href="https://library.tamu.edu/sitemap.html">Site Map</a></li>
+        </ul>
+        <h3>Follow Us</h3>
+        <ul class="tamu-footer__social">
+          <li><a href="https://www.facebook.com/profile.php?id=61577442545402" aria-label="Follow us on Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/tamulibraries" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://twitter.com/tamulibraries" aria-label="Follow us on Twitter"><i class="fa-brands fa-square-x-twitter" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.youtube.com/user/tamulibrary" aria-label="Follow us on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+          <li><a href="https://linkedin.com/company/tamulibraries" aria-label="Follow us on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="tamu-footer__utility">
+      <ul>
+        <li><a href="https://howdy.tamu.edu">howdy.tamu.edu</a></li>
+        <li><a href="https://www.tamu.edu">Texas A&amp;M University</a></li>
+        <li><a href="https://library.tamu.edu/about/policies/compliance.html">Site Policies</a></li>
+        <li><a href="https://accessibility.tamu.edu/">Accessibility</a></li>
+        <li><a href="https://txcrews.org/school-dashboard/61">Texas CREWS</a></li>
+        <li><a href="https://library.tamu.edu/contact-us.html">Comments</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // aux.js leaves the mobile menu open on same-page links, so close it.
+    document.querySelectorAll('#mega-menu a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var toggle = document.querySelector('.mobile-toggle__menu');
+        if (toggle.getAttribute('aria-expanded') !== 'true') return;
+        toggle.click();
+        // aux.js returns focus to the toggle first, which cancels the jump.
+        setTimeout(function () { document.querySelector(link.hash).scrollIntoView({ behavior: 'instant' }); }, 50);
+      });
+    });
+
+    // Exhibit filter
+    (function () {
+      var cards = Array.from(document.querySelectorAll('.exhibits__grid > li'));
+      if (cards.length < 2) return;
+      var wrap = document.querySelector('.filter');
+      var input = document.getElementById('exhibit-filter');
+      var count = wrap.querySelector('.filter__count');
+      var empty = document.querySelector('.no-results');
+      wrap.hidden = false;
+
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        var shown = 0;
+        cards.forEach(function (card) {
+          var match = card.textContent.toLowerCase().includes(q);
+          card.hidden = !match;
+          if (match) shown++;
+        });
+        empty.hidden = shown > 0;
+        count.textContent = q ? shown + ' of ' + cards.length + ' exhibits' : '';
+      });
+    })();
+  </script>
+</body>
+</html>

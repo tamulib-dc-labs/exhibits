@@ -1,0 +1,219 @@
+/*
+ * Page styles for the exhibits index. The header is styled by aux-chrome.css
+ * (copied from the TAMU Canopy template); everything here mirrors the look of
+ * the Canopy exhibits: hero, cards, buttons and footer.
+ */
+:root {
+  --primary-brand: #500000;
+  --primary-brand-dark: #3c0000;
+  --primary-brand-light: #732f2f;
+  --ivory: #e9e4dc;
+  --cream: #d6d3c4;
+  --white: #ffffff;
+  --gold: #af8846;
+  --gray-100: #f6f6f6;
+  --gray-300: #d1d1d1;
+  --gray-600: #626262;
+  --gray-900: #202020;
+  --work-sans: "Work Sans", Arial, sans-serif;
+  --open-sans: "Open Sans", Arial, sans-serif;
+  --oswald: "Oswald", Arial, sans-serif;
+  --georgia: Georgia, Times, serif;
+  --content: 1080px;
+  --wide: 1300px;
+}
+
+/* Stands in for the Tailwind reset aux-chrome.css expects underneath it. */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+  a { color: inherit; text-decoration: inherit; }
+  button, input { font: inherit; color: inherit; background: transparent; border-radius: 0; }
+  ul { list-style: none; }
+  img, svg { display: block; }
+  h1, h2, h3 { font-size: inherit; font-weight: inherit; }
+}
+
+[hidden] { display: none !important; }
+html { font-size: 110%; scroll-behavior: smooth; }
+body {
+  font-family: var(--open-sans);
+  line-height: 1.5;
+  color: var(--gray-900);
+  background: #fcfcfd;
+}
+main :focus-visible { outline: 2px dotted var(--gold); outline-offset: 3px; }
+.tamu-footer :focus-visible { outline: 2px dotted var(--white); outline-offset: 3px; }
+
+/* ── Header: line the nav up as the Canopy sites do ── */
+@media (min-width: 769px) {
+  .aux-chrome #mega-menu { max-width: none; padding-inline: max(0px, calc((100% - 1400px) / 2)); }
+  .aux-chrome #mega-menu .main-nav__links { margin: 0; }
+}
+
+/* ── Hero ── */
+.hero { background: linear-gradient(173deg, var(--gray-100) 5rem, var(--ivory) 61.8%, var(--cream) 100%); }
+.hero__layout {
+  max-width: var(--wide);
+  margin-inline: auto;
+  padding: clamp(1.618rem, 4vw, 3rem) 1.618rem;
+  display: grid;
+  gap: clamp(1.618rem, 5vw, 3.5rem);
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .hero__layout { grid-template-columns: 1fr 1fr; min-height: 460px; }
+}
+.hero__headline {
+  font-size: clamp(2rem, 4vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.01em;
+}
+.hero__description {
+  max-width: 42rem;
+  margin-top: 1.5rem;
+  font-family: var(--georgia);
+  font-size: 1.25rem;
+}
+.hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.hero__feature { display: block; }
+.hero__feature img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 14px;
+  background: var(--ivory);
+}
+.hero__caption { display: block; margin-top: 1rem; text-align: center; font-size: .95rem; font-weight: 700; }
+.hero__feature:hover .hero__caption { color: var(--primary-brand); text-decoration: underline; }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .625rem 1.125rem;
+  border: 1px solid;
+  border-radius: 10px;
+  font-size: .9375rem;
+  transition: background-color .12s, color .12s, border-color .12s;
+}
+.button--primary { background: var(--primary-brand, #500000); border-color: var(--primary-brand, #500000); color: var(--white); }
+.button--primary:hover { background: var(--primary-brand-light); border-color: var(--primary-brand-light); }
+.button--secondary { border-color: #8b8d98; }
+.button--secondary:hover { border-color: var(--primary-brand); color: var(--primary-brand); }
+
+/* ── Exhibit list ── */
+.exhibits { max-width: var(--content); margin-inline: auto; padding: 3rem 1.618rem 4rem; }
+.exhibits__heading { font-family: var(--oswald); font-size: 1.618rem; font-weight: 600; line-height: 1.2; }
+.filter { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.5rem; }
+.filter label { font-weight: 700; font-size: .9rem; }
+.filter input {
+  flex: 0 1 24rem;
+  min-width: 0;
+  height: 2.5rem;
+  padding-inline: .75rem;
+  border: 2px solid var(--primary-brand);
+  background: var(--white);
+}
+.filter__count, .no-results { color: var(--gray-600); font-size: .9rem; }
+.no-results { margin-top: 1.5rem; }
+
+.exhibits__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: clamp(1rem, 2vw, 1.75rem);
+  margin-top: 2rem;
+}
+.card {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fcfcfd;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .1), 0 2px 8px rgba(0, 0, 0, .06);
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), 0 10px 24px rgba(0, 0, 0, .12); }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--ivory); }
+/* Stands in for the image when an exhibit has none. */
+.card__placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  background: var(--primary-brand, #500000);
+  color: var(--white);
+  font-family: var(--oswald);
+  font-size: 4rem;
+}
+.card__body { padding: .75rem 1rem 1.25rem; }
+.card__title { font-weight: 700; }
+.card:hover .card__title { color: var(--primary-brand); text-decoration: underline; text-underline-offset: .2em; }
+.card__meta { font-size: .875rem; color: var(--gray-600); }
+.card__description { margin-top: .6rem; font-family: var(--georgia); font-size: .9375rem; }
+
+/* A lone exhibit gets a full-width row instead of one card beside empty space. */
+@media (min-width: 769px) {
+  .exhibits__grid:has(> :only-child) { grid-template-columns: 1fr; }
+  .exhibits__grid > :only-child .card { display: grid; grid-template-columns: 2fr 3fr; align-items: center; }
+  .exhibits__grid > :only-child .card img { height: 100%; }
+  .exhibits__grid > :only-child .card__body { padding: 1.5rem 2rem; }
+  .exhibits__grid > :only-child .card__title { font-size: 1.25rem; }
+  .exhibits__grid > :only-child .card__description { font-size: 1rem; }
+}
+
+/* ── Footer ── */
+.tamu-footer { background: var(--primary-brand, #500000); color: var(--white); }
+.tamu-footer a:hover { text-decoration: underline; }
+.tamu-footer__grid {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 2.5rem 1.5rem;
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+@media (min-width: 769px) {
+  .tamu-footer__grid { grid-template-columns: 1fr 2fr 1fr; }
+}
+.tamu-footer__support {
+  display: block;
+  margin-top: .5rem;
+  padding: 1rem 1.5rem;
+  border: 3px solid var(--white);
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.tamu-footer__askus { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.tamu-footer__askus h2 { font-family: var(--oswald); font-size: 1.4rem; font-weight: 700; line-height: 1.2; text-transform: uppercase; }
+.tamu-footer__links { display: grid; gap: .6rem; }
+.tamu-footer__links i { margin-right: .5rem; }
+.tamu-footer h3 { margin: 1.5rem 0 .75rem; font-family: var(--oswald); font-weight: 700; }
+.tamu-footer__social { display: flex; gap: .85rem; font-size: 1.5rem; }
+.tamu-footer__utility {
+  background: #3b0000;
+  border-top: 1px solid rgba(255, 255, 255, .15);
+  color: #ccc;
+  font-size: .8rem;
+}
+.tamu-footer__utility ul {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: .75rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem 1.5rem;
+}
+
+/* Room for AUX's fixed mobile Menu bar, which would cover the last links. */
+@media (max-width: 768px) {
+  .tamu-footer__utility { padding-bottom: 60px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card, .button { transition: none; }
+  .card:hover { transform: none; }
+}
